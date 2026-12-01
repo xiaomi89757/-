@@ -11,18 +11,18 @@
   },
   {
    "key": "src02",
-   "name": "非凡资源",
+   "name": "360 资源",
    "type": 1,
-   "api": "http://api.ffzyapi.com/api.php/provide/vod",
+   "api": "http://360zyzz.com/api.php/provide/vod",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1
   },
   {
    "key": "src03",
-   "name": "豪华资源",
+   "name": "金鹰点播",
    "type": 1,
-   "api": "http://hhzyapi.com/api.php/provide/vod",
+   "api": "http://jyzyapi.com/provide/vod/from/jinyingyun/at/json",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1
@@ -38,18 +38,18 @@
   },
   {
    "key": "src05",
-   "name": "金鹰点播",
+   "name": "豪华资源",
    "type": 1,
-   "api": "http://jyzyapi.com/provide/vod/from/jinyingyun/at/json",
+   "api": "http://hhzyapi.com/api.php/provide/vod",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1
   },
   {
    "key": "src06",
-   "name": "魔都动漫",
+   "name": "魔都资源",
    "type": 1,
-   "api": "http://caiji.moduapi.cc/api.php/provide/vod",
+   "api": "http://www.mdzyapi.com/api.php/provide/vod",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1
@@ -65,18 +65,18 @@
   },
   {
    "key": "src08",
-   "name": "360 资源",
+   "name": "魔都动漫",
    "type": 1,
-   "api": "http://360zyzz.com/api.php/provide/vod",
+   "api": "http://caiji.moduapi.cc/api.php/provide/vod",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1
   },
   {
    "key": "src09",
-   "name": "魔都资源",
+   "name": "无尽影视",
    "type": 1,
-   "api": "http://www.mdzyapi.com/api.php/provide/vod",
+   "api": "http://api.wujinapi.com/api.php/provide/vod",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1
@@ -92,9 +92,9 @@
   },
   {
    "key": "src11",
-   "name": "无尽影视",
+   "name": "非凡资源",
    "type": 1,
-   "api": "http://api.wujinapi.com/api.php/provide/vod",
+   "api": "http://api.ffzyapi.com/api.php/provide/vod",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1
