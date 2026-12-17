@@ -2,15 +2,6 @@
  "sites": [
   {
    "key": "src01",
-   "name": "非凡资源",
-   "type": 1,
-   "api": "http://api.ffzyapi.com/api.php/provide/vod",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1
-  },
-  {
-   "key": "src02",
    "name": "金鹰点播",
    "type": 1,
    "api": "http://jyzyapi.com/provide/vod/from/jinyingyun/at/json",
@@ -19,10 +10,19 @@
    "filterable": 1
   },
   {
-   "key": "src03",
-   "name": "U酷影视",
+   "key": "src02",
+   "name": "非凡资源",
    "type": 1,
-   "api": "http://api.ukuapi88.com/api.php/provide/vod",
+   "api": "http://api.ffzyapi.com/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "src03",
+   "name": "红牛资源",
+   "type": 1,
+   "api": "http://www.hongniuzy2.com/api.php/provide/vod",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1
@@ -38,18 +38,18 @@
   },
   {
    "key": "src05",
-   "name": "最大资源",
+   "name": "光速资源",
    "type": 1,
-   "api": "http://api.zuidapi.com/api.php/provide/vod",
+   "api": "http://api.guangsuapi.com/api.php/provide/vod",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1
   },
   {
    "key": "src06",
-   "name": "红牛资源",
+   "name": "U酷影视",
    "type": 1,
-   "api": "http://www.hongniuzy2.com/api.php/provide/vod",
+   "api": "http://api.ukuapi88.com/api.php/provide/vod",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1
@@ -83,18 +83,18 @@
   },
   {
    "key": "src10",
-   "name": "无尽影视",
+   "name": "最大资源",
    "type": 1,
-   "api": "http://api.wujinapi.com/api.php/provide/vod",
+   "api": "http://api.zuidapi.com/api.php/provide/vod",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1
   },
   {
    "key": "src11",
-   "name": "光速资源",
+   "name": "无尽影视",
    "type": 1,
-   "api": "http://api.guangsuapi.com/api.php/provide/vod",
+   "api": "http://api.wujinapi.com/api.php/provide/vod",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1
