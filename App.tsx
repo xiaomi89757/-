@@ -107,7 +107,7 @@ const App: React.FC = () => {
           <div className="bg-blue-600 text-white px-4 py-2 flex items-center justify-between shadow-lg animate-slide-down z-50">
             <div className="flex items-center gap-2">
               <Download size={18} className="animate-bounce" />
-              <span className="text-sm font-bold">安装“二炼钢平台”到桌面</span>
+              <span className="text-sm font-bold">安装“ehshub”到桌面</span>
             </div>
             <div className="flex gap-4">
               <button onClick={() => setShowInstallBanner(false)} className="text-xs opacity-70">以后再说</button>
@@ -117,8 +117,11 @@ const App: React.FC = () => {
         )}
         <header className="lg:hidden sticky top-0 z-10 flex items-center justify-between bg-white/95 backdrop-blur-sm border-b border-slate-200 px-4 py-2.5 shadow-sm">
           <div className="flex items-center gap-2">
-            <div className="w-8 h-8 bg-blue-600 rounded-lg flex items-center justify-center text-white font-bold text-lg">二</div>
-            <span className="font-extrabold text-slate-800 tracking-tight">第二炼钢厂</span>
+            <div className="w-8 h-8 bg-blue-600 rounded-lg flex items-center justify-center text-white font-bold text-lg">e</div>
+            <div className="flex flex-col leading-tight">
+              <span className="font-extrabold text-slate-800 tracking-tight">ehshub</span>
+              <span className="text-[10px] text-slate-500">第二炼钢厂</span>
+            </div>
           </div>
           
           <div className="relative">
