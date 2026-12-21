@@ -1,4 +1,4 @@
-// 临时诊断函数：/_dbg?u=<encoded url>  测试 Cloudflare 边缘到上游的可达性（用完删除）
+// 临时诊断函数：/_dbg?u=<encoded url>&ua=browser  测试 Cloudflare 边缘到上游的可达性（用完删除）
 export async function onRequest(context) {
   const u = new URL(context.request.url);
   const target = u.searchParams.get("u");
@@ -14,7 +14,9 @@ export async function onRequest(context) {
     const r = await fetch(target, { headers, redirect: "follow", signal: ac.signal });
     clearTimeout(timer);
     const b = await r.text();
-    out.push("fetch ok status=" + r.status + " len=" + b.length + " ms=" + (Date.now() - t0) + " head=" + JSON.stringify(b.slice(0, 80)));
+    out.push("fetch ok status=" + r.status + " len=" + b.length + " ms=" + (Date.now() - t0));
+    out.push("headers=" + JSON.stringify(Object.fromEntries(r.headers.entries())).slice(0, 400));
+    out.push("body=" + b.slice(0, 500).replace(/\s+/g, " "));
   } catch (e) {
     out.push("fetch ERR name=" + (e && e.name) + " msg=" + (e && e.message) + " cause=" + (e && e.cause ? String(e.cause) : "") + " stack=" + String(e && e.stack).slice(0, 200));
   }
