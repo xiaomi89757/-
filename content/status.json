@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-23T14:35:59.705Z",
+  "updatedAt": "2026-12-23T19:46:28.538Z",
   "commit": {
-    "sha": "198596dcf1a301a32743bef399e09b2237b5de60",
-    "message": "新增「安全履职自动化」十篇连载，按日定时发布",
-    "date": "2026-12-23T14:13:11Z",
-    "url": "https://github.com/xiaomi89757/-/commit/198596dcf1a301a32743bef399e09b2237b5de60"
+    "sha": "583acfff24e8357da61e721c129fb51d6b62aafc",
+    "message": "移除旧视频，只保留自制电动叉车安全培训视频",
+    "date": "2026-12-23T14:38:01Z",
+    "url": "https://github.com/xiaomi89757/-/commit/583acfff24e8357da61e721c129fb51d6b62aafc"
   },
   "latestPost": {
-    "slug": "safety-kb-40000-files",
-    "title": "安全员做知识库：4 万份文件怎么分类、怎么让人搜得到",
-    "date": "2026-12-21",
-    "summary": "目录、命名、标签和检索的取舍；为什么“按部门分”通常不好用。"
+    "slug": "safety-duty-automation-01-why",
+    "title": "安全履职自动化（一）：每周日晚上，我对着 40 多份表算分",
+    "date": "2026-12-24",
+    "summary": "制度定到人、分值定到项，执行却卡在收表和对表；三个端倪，让我把“表”降级、把“群”提上来。"
   },
   "latestVideo": {
     "bvid": "BV1giUXzuEKu",
@@ -22,7 +22,7 @@
     "url": "https://www.bilibili.com/video/BV1giUXzuEKu"
   },
   "counts": {
-    "posts": 5,
+    "posts": 6,
     "projects": 5,
     "videos": 1
   },
@@ -30,11 +30,11 @@
     {
       "idx": "01",
       "label": "刚写完",
-      "title": "安全员做知识库：4 万份文件怎么分类、怎么让人搜得到",
-      "meta": "2026-12-21 · 笔记",
+      "title": "安全履职自动化（一）：每周日晚上，我对着 40 多份表算分",
+      "meta": "2026-12-24 · 笔记",
       "status": "已发布",
       "done": true,
-      "href": "/notes/safety-kb-40000-files"
+      "href": "/notes/safety-duty-automation-01-why"
     },
     {
       "idx": "02",
@@ -48,11 +48,11 @@
     {
       "idx": "03",
       "label": "最近改动",
-      "title": "新增「安全履职自动化」十篇连载，按日定时发布",
+      "title": "移除旧视频，只保留自制电动叉车安全培训视频",
       "meta": "2026-12-23 · GitHub",
       "status": "已提交",
       "done": true,
-      "href": "https://github.com/xiaomi89757/-/commit/198596dcf1a301a32743bef399e09b2237b5de60"
+      "href": "https://github.com/xiaomi89757/-/commit/583acfff24e8357da61e721c129fb51d6b62aafc"
     }
   ],
   "site": {
