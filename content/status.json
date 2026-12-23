@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-23T13:31:55.875Z",
+  "updatedAt": "2026-12-23T13:41:30.309Z",
   "commit": {
-    "sha": "4966cd4668f522173aad8c73414b77501bf3cc5b",
-    "message": "域名迁移 stelg.xyz -> ehshub.com.cn，品牌改 ehshub",
-    "date": "2026-12-18T14:45:23Z",
-    "url": "https://github.com/xiaomi89757/-/commit/4966cd4668f522173aad8c73414b77501bf3cc5b"
+    "sha": "693ee6f789e17bd8a540a7474121bfa2bded0197",
+    "message": "重写为纸感杂志新版，删除旧版页面并接入轻量状态自动同步",
+    "date": "2026-12-23T13:38:04Z",
+    "url": "https://github.com/xiaomi89757/-/commit/693ee6f789e17bd8a540a7474121bfa2bded0197"
   },
   "latestPost": {
     "slug": "safety-kb-40000-files",
@@ -48,11 +48,11 @@
     {
       "idx": "03",
       "label": "最近改动",
-      "title": "域名迁移 stelg.xyz -> ehshub.com.cn，品牌改 ehshub",
-      "meta": "2026-12-18 · GitHub",
+      "title": "重写为纸感杂志新版，删除旧版页面并接入轻量状态自动同步",
+      "meta": "2026-12-23 · GitHub",
       "status": "已提交",
       "done": true,
-      "href": "https://github.com/xiaomi89757/-/commit/4966cd4668f522173aad8c73414b77501bf3cc5b"
+      "href": "https://github.com/xiaomi89757/-/commit/693ee6f789e17bd8a540a7474121bfa2bded0197"
     }
   ],
   "site": {
