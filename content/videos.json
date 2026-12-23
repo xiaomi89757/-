@@ -1,0 +1,62 @@
+{
+  "mid": "1060648600",
+  "owner": "bili_50272941511",
+  "updatedAt": "2026-12-23T13:19:40.993Z",
+  "source": "https://api.bilibili.com/x/web-interface/view",
+  "items": [
+    {
+      "bvid": "BV1U5w4zyE7z",
+      "title": "77分享七十七：彼得德鲁克管理思维",
+      "pubdate": 1773471551,
+      "duration": 216,
+      "cover": "/media/videos/BV1U5w4zyE7z.jpg",
+      "remoteCover": "https://i2.hdslb.com/bfs/archive/5691c923513d1033943f703b11281446e81ac0f7.jpg",
+      "url": "https://www.bilibili.com/video/BV1U5w4zyE7z"
+    },
+    {
+      "bvid": "BV1BUzsBPERL",
+      "title": "53分享五十三：德鲁克管理思维，为什么时间总不够用",
+      "pubdate": 1769066343,
+      "duration": 231,
+      "cover": "/media/videos/BV1BUzsBPERL.jpg",
+      "remoteCover": "https://i0.hdslb.com/bfs/archive/71625173d69d034610cc14641e245576f6dd835a.jpg",
+      "url": "https://www.bilibili.com/video/BV1BUzsBPERL"
+    },
+    {
+      "bvid": "BV1nyB8BEEGR",
+      "title": "31分享三十一：德鲁克解决问题的处置思维",
+      "pubdate": 1766452200,
+      "duration": 171,
+      "cover": "/media/videos/BV1nyB8BEEGR.jpg",
+      "remoteCover": "https://i1.hdslb.com/bfs/archive/d5c20453ecbd6a6abcb67bbdceeb1c203bcb803c.jpg",
+      "url": "https://www.bilibili.com/video/BV1nyB8BEEGR"
+    },
+    {
+      "bvid": "BV1n1B8BmE33",
+      "title": "16分享十六：德鲁克管理思维",
+      "pubdate": 1766452023,
+      "duration": 82,
+      "cover": "/media/videos/BV1n1B8BmE33.jpg",
+      "remoteCover": "https://i2.hdslb.com/bfs/archive/7dfa724e92e05e9148a6b070dc464788682818e5.jpg",
+      "url": "https://www.bilibili.com/video/BV1n1B8BmE33"
+    },
+    {
+      "bvid": "BV1n1B8BmEK4",
+      "title": "11分享十一：格鲁克工作逻辑思维",
+      "pubdate": 1766451985,
+      "duration": 227,
+      "cover": "/media/videos/BV1n1B8BmEK4.jpg",
+      "remoteCover": "https://i0.hdslb.com/bfs/archive/2e5f5b32a44a79cc7989426026a944d86f23dfa9.jpg",
+      "url": "https://www.bilibili.com/video/BV1n1B8BmEK4"
+    },
+    {
+      "bvid": "BV1eyqBB4EQp",
+      "title": "05分享五：（德鲁克管理思维）如何让员工主动承担责仼，打造高效绩团队",
+      "pubdate": 1766199241,
+      "duration": 214,
+      "cover": "/media/videos/BV1eyqBB4EQp.jpg",
+      "remoteCover": "https://i1.hdslb.com/bfs/archive/fa69c243652c4aa08189186d369424f49cdb28d3.jpg",
+      "url": "https://www.bilibili.com/video/BV1eyqBB4EQp"
+    }
+  ]
+}

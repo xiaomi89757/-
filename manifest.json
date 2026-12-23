@@ -1,23 +1,17 @@
-
 {
-  "name": "ehshub · 第二炼钢厂综合管理平台",
-  "short_name": "ehshub",
+  "name": "一名安全员的业余实验室",
+  "short_name": "业余实验室",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#f8fafc",
-  "theme_color": "#2563eb",
-  "description": "ehshub（第二炼钢厂综合管理平台）：集主页通知、重要文件、精益管理、岗位规范、安全应急、查询服务及应用下载于一体。",
-  "orientation": "portrait-primary",
+  "background_color": "#f4f1ea",
+  "theme_color": "#f4f1ea",
+  "description": "安全宣传、知识库、自动化工具与家庭 NAS 的公开笔记。",
   "icons": [
     {
-      "src": "https://cdn-icons-png.flaticon.com/512/11689/11689178.png",
-      "sizes": "192x192",
-      "type": "image/png"
-    },
-    {
-      "src": "https://cdn-icons-png.flaticon.com/512/11689/11689178.png",
-      "sizes": "512x512",
-      "type": "image/png"
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
     }
   ]
 }

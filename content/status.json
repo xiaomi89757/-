@@ -1,0 +1,61 @@
+{
+  "updatedAt": "2026-12-23T13:31:55.875Z",
+  "commit": {
+    "sha": "4966cd4668f522173aad8c73414b77501bf3cc5b",
+    "message": "域名迁移 stelg.xyz -> ehshub.com.cn，品牌改 ehshub",
+    "date": "2026-12-18T14:45:23Z",
+    "url": "https://github.com/xiaomi89757/-/commit/4966cd4668f522173aad8c73414b77501bf3cc5b"
+  },
+  "latestPost": {
+    "slug": "safety-kb-40000-files",
+    "title": "安全员做知识库：4 万份文件怎么分类、怎么让人搜得到",
+    "date": "2026-12-21",
+    "summary": "目录、命名、标签和检索的取舍；为什么“按部门分”通常不好用。"
+  },
+  "latestVideo": {
+    "bvid": "BV1U5w4zyE7z",
+    "title": "77分享七十七：彼得德鲁克管理思维",
+    "pubdate": 1773471551,
+    "duration": 216,
+    "cover": "/media/videos/BV1U5w4zyE7z.jpg",
+    "remoteCover": "https://i2.hdslb.com/bfs/archive/5691c923513d1033943f703b11281446e81ac0f7.jpg",
+    "url": "https://www.bilibili.com/video/BV1U5w4zyE7z"
+  },
+  "counts": {
+    "posts": 5,
+    "projects": 5,
+    "videos": 6
+  },
+  "now": [
+    {
+      "idx": "01",
+      "label": "刚写完",
+      "title": "安全员做知识库：4 万份文件怎么分类、怎么让人搜得到",
+      "meta": "2026-12-21 · 笔记",
+      "status": "已发布",
+      "done": true,
+      "href": "/notes/safety-kb-40000-files"
+    },
+    {
+      "idx": "02",
+      "label": "刚上传",
+      "title": "77分享七十七：彼得德鲁克管理思维",
+      "meta": "2026-03-14 · 视频",
+      "status": "B 站",
+      "done": false,
+      "href": "/videos"
+    },
+    {
+      "idx": "03",
+      "label": "最近改动",
+      "title": "域名迁移 stelg.xyz -> ehshub.com.cn，品牌改 ehshub",
+      "meta": "2026-12-18 · GitHub",
+      "status": "已提交",
+      "done": true,
+      "href": "https://github.com/xiaomi89757/-/commit/4966cd4668f522173aad8c73414b77501bf3cc5b"
+    }
+  ],
+  "site": {
+    "name": "一名安全员的业余实验室"
+  }
+}

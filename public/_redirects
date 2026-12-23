@@ -1,0 +1,4 @@
+# SPA 回退：非静态资源路径交给 index.html 处理前端路由。
+# Cloudflare Pages 会优先返回 dist 中真实存在的静态文件，
+# 所以 /usghgdfdra/tvbox.json 与 /usghgdfdra/live.txt 不会被这条规则吞掉。
+/* /index.html 200

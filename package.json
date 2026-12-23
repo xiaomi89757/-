@@ -1,19 +1,21 @@
-
 {
-  "name": "steel-plant-platform",
+  "name": "ehs-hub-site",
   "private": true,
-  "version": "2.1.0",
+  "version": "3.0.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build",
-    "preview": "vite preview"
+    "build": "vite build && node scripts/gen-static.mjs",
+    "preview": "vite preview",
+    "sync:videos": "node scripts/sync-bilibili.mjs",
+    "sync:status": "node scripts/sync-status.mjs",
+    "sync": "node scripts/sync-bilibili.mjs && node scripts/sync-status.mjs"
   },
   "dependencies": {
+    "marked": "^15.0.7",
     "react": "^19.2.0",
     "react-dom": "^19.2.0",
-    "lucide-react": "^0.555.0",
-    "@google/genai": "^1.33.0"
+    "react-router-dom": "^7.5.0"
   },
   "devDependencies": {
     "@types/react": "^19.2.7",
