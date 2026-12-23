@@ -10,7 +10,7 @@ export default function Videos() {
       <header className="wrap page-head">
         <div className="crumbs"><Link to="/">首页</Link> / 视频</div>
         <h1>视频</h1>
-        <p className="lead">管理思维分享的存档，全部来自 B 站。封面存在站内，页面加载时不请求第三方；点开封面之后才创建播放器。</p>
+        <p className="lead">安全现场视频的存档，全部来自 B 站。封面存在站内，页面加载时不请求第三方；点开封面之后才创建播放器。</p>
         <div className="tabs">
           <Link className="tab" to="/notes">文章</Link>
           <span className="tab active">视频</span>

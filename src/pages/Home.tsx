@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { site, projects, videos, posts, status, formatShortDate } from '../lib/content';
+import { site, projects, videos, posts, status, formatShortDate, formatDate, formatDuration } from '../lib/content';
 import VideoEmbed from '../components/VideoEmbed';
 import ProjectViz from '../components/ProjectViz';
 import { usePageTitle } from '../lib/usePageTitle';
@@ -98,15 +98,27 @@ export default function Home() {
           </div>
           <Link className="sec-link" to="/videos">全部视频 →</Link>
         </div>
-        <p className="video-lead">管理思维分享。封面存在本地，页面不请求 B 站；点开封面之后才加载播放器。</p>
-        <div className="video-grid">
-          {latestVideos.map((v) => (
-            <article className="video-card" key={v.bvid}>
-              <VideoEmbed video={v} />
-              <Link to="/videos" className="video-title">{v.title}</Link>
-            </article>
-          ))}
-        </div>
+        <p className="video-lead">电动叉车安全操作，8 分钟讲透。封面存在本地，页面不请求 B 站；点开封面之后才加载播放器。</p>
+        {latestVideos.length === 1 ? (
+          <article className="video-feature">
+            <VideoEmbed video={latestVideos[0]} />
+            <div className="video-feature-body">
+              <div className="meta mono">{formatDate(latestVideos[0].pubdate * 1000)} · {formatDuration(latestVideos[0].duration)} · B 站</div>
+              <h3><Link to="/videos">{latestVideos[0].title}</Link></h3>
+              <p>电叉安静、起步快，从背后过来可能一点声音都听不见；电池就在座位底下，撞一下当时没事，过两天就冒烟。</p>
+              <Link className="read" to="/videos">在视频页观看 →</Link>
+            </div>
+          </article>
+        ) : (
+          <div className="video-grid">
+            {latestVideos.map((v) => (
+              <article className="video-card" key={v.bvid}>
+                <VideoEmbed video={v} />
+                <Link to="/videos" className="video-title">{v.title}</Link>
+              </article>
+            ))}
+          </div>
+        )}
       </section>
 
       {lead && (

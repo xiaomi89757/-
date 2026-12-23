@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T14:33:48.046Z",
+  "updatedAt": "2026-12-23T14:35:59.705Z",
   "commit": {
     "sha": "198596dcf1a301a32743bef399e09b2237b5de60",
     "message": "新增「安全履职自动化」十篇连载，按日定时发布",
@@ -13,18 +13,18 @@
     "summary": "目录、命名、标签和检索的取舍；为什么“按部门分”通常不好用。"
   },
   "latestVideo": {
-    "bvid": "BV1U5w4zyE7z",
-    "title": "77分享七十七：彼得德鲁克管理思维",
-    "pubdate": 1773471551,
-    "duration": 216,
-    "cover": "/media/videos/BV1U5w4zyE7z.jpg",
-    "remoteCover": "https://i2.hdslb.com/bfs/archive/5691c923513d1033943f703b11281446e81ac0f7.jpg",
-    "url": "https://www.bilibili.com/video/BV1U5w4zyE7z"
+    "bvid": "BV1giUXzuEKu",
+    "title": "电动叉车不是更安全了，它是把危险藏起来了！8分钟讲透电动叉车安全操作：绕车6看4试、充电六条、锂电池起火处置",
+    "pubdate": 1798036465,
+    "duration": 522,
+    "cover": "/media/videos/BV1giUXzuEKu.jpg",
+    "remoteCover": "https://i1.hdslb.com/bfs/archive/ca63ee2a775b5f55dbea39915bc2f1fdf9334fb1.jpg",
+    "url": "https://www.bilibili.com/video/BV1giUXzuEKu"
   },
   "counts": {
     "posts": 5,
     "projects": 5,
-    "videos": 6
+    "videos": 1
   },
   "now": [
     {
@@ -39,8 +39,8 @@
     {
       "idx": "02",
       "label": "刚上传",
-      "title": "77分享七十七：彼得德鲁克管理思维",
-      "meta": "2026-03-14 · 视频",
+      "title": "电动叉车不是更安全了，它是把危险藏起来了！8分钟讲透电动叉车安全操作：绕车6看4试、充电六条、锂电池起火处置",
+      "meta": "2026-12-23 · 视频",
       "status": "B 站",
       "done": false,
       "href": "/videos"
