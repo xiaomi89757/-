@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-23T14:10:51.829Z",
+  "updatedAt": "2026-12-23T14:33:48.046Z",
   "commit": {
-    "sha": "d1d20ce74f344d9691ce09b465f6b6e2a242f9cb",
-    "message": "把 manifest.json 移到 public，避免 PWA 清单被 SPA 回退成 HTML",
-    "date": "2026-12-23T13:43:41Z",
-    "url": "https://github.com/xiaomi89757/-/commit/d1d20ce74f344d9691ce09b465f6b6e2a242f9cb"
+    "sha": "198596dcf1a301a32743bef399e09b2237b5de60",
+    "message": "新增「安全履职自动化」十篇连载，按日定时发布",
+    "date": "2026-12-23T14:13:11Z",
+    "url": "https://github.com/xiaomi89757/-/commit/198596dcf1a301a32743bef399e09b2237b5de60"
   },
   "latestPost": {
     "slug": "safety-kb-40000-files",
@@ -48,11 +48,11 @@
     {
       "idx": "03",
       "label": "最近改动",
-      "title": "把 manifest.json 移到 public，避免 PWA 清单被 SPA 回退成 HTML",
+      "title": "新增「安全履职自动化」十篇连载，按日定时发布",
       "meta": "2026-12-23 · GitHub",
       "status": "已提交",
       "done": true,
-      "href": "https://github.com/xiaomi89757/-/commit/d1d20ce74f344d9691ce09b465f6b6e2a242f9cb"
+      "href": "https://github.com/xiaomi89757/-/commit/198596dcf1a301a32743bef399e09b2237b5de60"
     }
   ],
   "site": {
