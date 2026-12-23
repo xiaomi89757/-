@@ -79,6 +79,16 @@ function countReadingMinutes(md: string): number {
   return Math.max(1, Math.ceil(cn / 300));
 }
 
+// 定时发布：date 晚于今天（北京时间）的文章暂不进入站点列表 / RSS / 详情页，
+// 每天 00:00 后由 sync-light-status 工作流检测到最新文章变化并触发重建，自动“解锁”当天一篇。
+export function todayCN(): string {
+  return new Intl.DateTimeFormat('sv-SE', { timeZone: 'Asia/Shanghai' }).format(new Date());
+}
+
+function isReleased(date: string): boolean {
+  return /^\d{4}-\d{2}-\d{2}$/.test(date) && date <= todayCN();
+}
+
 export const posts: Post[] = Object.entries(rawPosts)
   .map(([filePath, raw]) => {
     const { data, body } = parseFrontmatter(raw);
@@ -95,7 +105,7 @@ export const posts: Post[] = Object.entries(rawPosts)
       readingMinutes: countReadingMinutes(body),
     };
   })
-  .filter((p) => p.title)
+  .filter((p) => p.title && isReleased(p.date))
   .sort((a, b) => b.date.localeCompare(a.date));
 
 export function getPost(slug?: string): Post | undefined {

@@ -44,7 +44,10 @@ async function loadPosts() {
       body,
     });
   }
-  return posts.filter((p) => !p.draft).sort((a, b) => b.date.localeCompare(a.date));
+  const today = new Intl.DateTimeFormat('sv-SE', { timeZone: 'Asia/Shanghai' }).format(new Date());
+  return posts
+    .filter((p) => !p.draft && /^\d{4}-\d{2}-\d{2}$/.test(p.date) && p.date <= today)
+    .sort((a, b) => b.date.localeCompare(a.date));
 }
 
 function rfc822(date) {

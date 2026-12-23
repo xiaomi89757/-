@@ -65,8 +65,10 @@ async function latestPost() {
       summary: data.summary || '',
     });
   }
-  posts.sort((a, b) => String(b.date).localeCompare(String(a.date)));
-  return posts;
+  const today = new Intl.DateTimeFormat('sv-SE', { timeZone: 'Asia/Shanghai' }).format(new Date());
+  return posts
+    .filter((p) => /^\d{4}-\d{2}-\d{2}$/.test(p.date) && p.date <= today)
+    .sort((a, b) => String(b.date).localeCompare(String(a.date)));
 }
 
 async function githubCommits() {
