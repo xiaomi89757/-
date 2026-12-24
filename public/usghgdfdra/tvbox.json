@@ -2,7 +2,7 @@
  "sites": [
   {
    "key": "src01",
-   "name": "非凡资源",
+   "name": "360 资源",
    "type": 1,
    "api": "https://voluntary-blogging-comparative-christina.trycloudflare.com/api/src01",
    "searchable": 1,
@@ -11,18 +11,18 @@
   },
   {
    "key": "src02",
-   "name": "360 资源",
+   "name": "-爱奇艺-",
    "type": 1,
-   "api": "https://voluntary-blogging-comparative-christina.trycloudflare.com/api/src02",
+   "api": "http://iqiyizyapi.com/api.php/provide/vod",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1
   },
   {
    "key": "src03",
-   "name": "-爱奇艺-",
+   "name": "非凡资源",
    "type": 1,
-   "api": "http://iqiyizyapi.com/api.php/provide/vod",
+   "api": "https://voluntary-blogging-comparative-christina.trycloudflare.com/api/src03",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1
