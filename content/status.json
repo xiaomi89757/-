@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T19:04:54.044Z",
+  "updatedAt": "2026-12-25T18:18:00.255Z",
   "commit": {
     "sha": "583acfff24e8357da61e721c129fb51d6b62aafc",
     "message": "移除旧视频，只保留自制电动叉车安全培训视频",
@@ -7,10 +7,10 @@
     "url": "https://github.com/xiaomi89757/-/commit/583acfff24e8357da61e721c129fb51d6b62aafc"
   },
   "latestPost": {
-    "slug": "safety-duty-automation-02-zero-standards",
-    "title": "安全履职自动化（二）：翻了 15 天群聊，标准落地率是 0",
-    "date": "2026-12-25",
-    "summary": "16 个标签的标准一条没用，大家自发用的是 9 项冒号式；94 个发言人里 33 个对不上人名。想自动化，先得让程序看懂人话。"
+    "slug": "safety-duty-automation-03-week1-people-shifts",
+    "title": "安全履职自动化（三）：第 1 周，先把“谁、哪天、哪一班”弄对",
+    "date": "2026-12-26",
+    "summary": "花名、重名、夜班跨天、班后补发；一条 19:13 的夜班班前会，被判成超时 11 小时。第一周只做对了一件事：每条消息都能对上人和记账日。"
   },
   "latestVideo": {
     "bvid": "BV1giUXzuEKu",
@@ -22,7 +22,7 @@
     "url": "https://www.bilibili.com/video/BV1giUXzuEKu"
   },
   "counts": {
-    "posts": 7,
+    "posts": 8,
     "projects": 5,
     "videos": 1
   },
@@ -30,11 +30,11 @@
     {
       "idx": "01",
       "label": "刚写完",
-      "title": "安全履职自动化（二）：翻了 15 天群聊，标准落地率是 0",
-      "meta": "2026-12-25 · 笔记",
+      "title": "安全履职自动化（三）：第 1 周，先把“谁、哪天、哪一班”弄对",
+      "meta": "2026-12-26 · 笔记",
       "status": "已发布",
       "done": true,
-      "href": "/notes/safety-duty-automation-02-zero-standards"
+      "href": "/notes/safety-duty-automation-03-week1-people-shifts"
     },
     {
       "idx": "02",
