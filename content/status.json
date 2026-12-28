@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T18:42:21.961Z",
+  "updatedAt": "2026-12-28T21:20:35.427Z",
   "commit": {
     "sha": "583acfff24e8357da61e721c129fb51d6b62aafc",
     "message": "移除旧视频，只保留自制电动叉车安全培训视频",
@@ -7,10 +7,10 @@
     "url": "https://github.com/xiaomi89757/-/commit/583acfff24e8357da61e721c129fb51d6b62aafc"
   },
   "latestPost": {
-    "slug": "safety-duty-automation-05-week3-table-as-index",
-    "title": "安全履职自动化（五）：第 3 周，把反馈表从“证据”降成“索引”",
-    "date": "2026-12-28",
-    "summary": "表说这周该做什么，群说实际做了什么；休假要有群内报备才算，能不填的表就不填，厂级和辅助工段直接按群记录生成。"
+    "slug": "safety-duty-automation-06-week4-review-web",
+    "title": "安全履职自动化（六）：第 4 周，做一个只审异常的网页",
+    "date": "2026-12-29",
+    "summary": "左边是反馈表，右边是群消息和照片；只有采纳/不采纳两个按钮，每条必须写理由，判定写成覆盖层而不是直接改表。"
   },
   "latestVideo": {
     "bvid": "BV1giUXzuEKu",
@@ -22,7 +22,7 @@
     "url": "https://www.bilibili.com/video/BV1giUXzuEKu"
   },
   "counts": {
-    "posts": 10,
+    "posts": 11,
     "projects": 5,
     "videos": 1
   },
@@ -30,11 +30,11 @@
     {
       "idx": "01",
       "label": "刚写完",
-      "title": "安全履职自动化（五）：第 3 周，把反馈表从“证据”降成“索引”",
-      "meta": "2026-12-28 · 笔记",
+      "title": "安全履职自动化（六）：第 4 周，做一个只审异常的网页",
+      "meta": "2026-12-29 · 笔记",
       "status": "已发布",
       "done": true,
-      "href": "/notes/safety-duty-automation-05-week3-table-as-index"
+      "href": "/notes/safety-duty-automation-06-week4-review-web"
     },
     {
       "idx": "02",
