@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T21:20:35.427Z",
+  "updatedAt": "2026-12-29T19:48:04.634Z",
   "commit": {
     "sha": "583acfff24e8357da61e721c129fb51d6b62aafc",
     "message": "移除旧视频，只保留自制电动叉车安全培训视频",
@@ -7,10 +7,10 @@
     "url": "https://github.com/xiaomi89757/-/commit/583acfff24e8357da61e721c129fb51d6b62aafc"
   },
   "latestPost": {
-    "slug": "safety-duty-automation-06-week4-review-web",
-    "title": "安全履职自动化（六）：第 4 周，做一个只审异常的网页",
-    "date": "2026-12-29",
-    "summary": "左边是反馈表，右边是群消息和照片；只有采纳/不采纳两个按钮，每条必须写理由，判定写成覆盖层而不是直接改表。"
+    "slug": "safety-duty-automation-07-week4-19-fixes",
+    "title": "安全履职自动化（七）：第 4 周，19 个问题修完，平均分从 68 回到 93",
+    "date": "2026-12-30",
+    "summary": "“为履职”是“未履职”的错字，一句主语读错让台账归错项，一个 19:30 的切点让夜班记录记错天。自动化最贵的不是开发，是校准。"
   },
   "latestVideo": {
     "bvid": "BV1giUXzuEKu",
@@ -22,7 +22,7 @@
     "url": "https://www.bilibili.com/video/BV1giUXzuEKu"
   },
   "counts": {
-    "posts": 11,
+    "posts": 12,
     "projects": 5,
     "videos": 1
   },
@@ -30,11 +30,11 @@
     {
       "idx": "01",
       "label": "刚写完",
-      "title": "安全履职自动化（六）：第 4 周，做一个只审异常的网页",
-      "meta": "2026-12-29 · 笔记",
+      "title": "安全履职自动化（七）：第 4 周，19 个问题修完，平均分从 68 回到 93",
+      "meta": "2026-12-30 · 笔记",
       "status": "已发布",
       "done": true,
-      "href": "/notes/safety-duty-automation-06-week4-review-web"
+      "href": "/notes/safety-duty-automation-07-week4-19-fixes"
     },
     {
       "idx": "02",
