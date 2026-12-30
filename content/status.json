@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-30T08:15:47.820Z",
+  "updatedAt": "2026-12-30T16:23:29.456Z",
   "commit": {
-    "sha": "8aff9a57f471242b38c95559dce681ad85925f5d",
+    "sha": "cad02850211136ba82bfd407c158c24e199504ca",
     "message": "",
-    "date": "2026-12-30T08:15:47.820Z",
-    "url": "https://github.com/xiaomi89757/-/commit/8aff9a57f471242b38c95559dce681ad85925f5d"
+    "date": "2026-12-30T16:23:29.455Z",
+    "url": "https://github.com/xiaomi89757/-/commit/cad02850211136ba82bfd407c158c24e199504ca"
   },
   "latestPost": {
-    "slug": "safety-duty-automation-07-week4-19-fixes",
-    "title": "安全履职自动化（七）：第 4 周，19 个问题修完，平均分从 68 回到 93",
-    "date": "2026-12-30",
-    "summary": "“为履职”是“未履职”的错字，一句主语读错让台账归错项，一个 19:30 的切点让夜班记录记错天。自动化最贵的不是开发，是校准。"
+    "slug": "safety-duty-automation-08-review",
+    "title": "安全履职自动化（八）：复盘，自动化能替你算账，替不了你定规矩",
+    "date": "2026-12-31",
+    "summary": "三条经验——口径只有一份、处处留痕、敢说不知道；三个还没解决的坑——数据缺失、语音不认、语义模糊。工具只做证据，不做处分。"
   },
   "latestVideo": {
     "bvid": "BV1giUXzuEKu",
@@ -22,7 +22,7 @@
     "url": "https://www.bilibili.com/video/BV1giUXzuEKu"
   },
   "counts": {
-    "posts": 12,
+    "posts": 13,
     "projects": 5,
     "videos": 1
   },
@@ -30,11 +30,11 @@
     {
       "idx": "01",
       "label": "刚写完",
-      "title": "安全履职自动化（七）：第 4 周，19 个问题修完，平均分从 68 回到 93",
-      "meta": "2026-12-30 · 笔记",
+      "title": "安全履职自动化（八）：复盘，自动化能替你算账，替不了你定规矩",
+      "meta": "2026-12-31 · 笔记",
       "status": "已发布",
       "done": true,
-      "href": "/notes/safety-duty-automation-07-week4-19-fixes"
+      "href": "/notes/safety-duty-automation-08-review"
     },
     {
       "idx": "02",
@@ -49,10 +49,10 @@
       "idx": "03",
       "label": "最近改动",
       "title": "更新站点内容",
-      "meta": "2026-12-30 · GitHub",
+      "meta": "2026-12-31 · GitHub",
       "status": "已提交",
       "done": true,
-      "href": "https://github.com/xiaomi89757/-/commit/8aff9a57f471242b38c95559dce681ad85925f5d"
+      "href": "https://github.com/xiaomi89757/-/commit/cad02850211136ba82bfd407c158c24e199504ca"
     }
   ],
   "site": {
