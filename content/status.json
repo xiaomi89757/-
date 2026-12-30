@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-29T19:48:04.634Z",
+  "updatedAt": "2026-12-30T01:10:52.607Z",
   "commit": {
-    "sha": "583acfff24e8357da61e721c129fb51d6b62aafc",
-    "message": "移除旧视频，只保留自制电动叉车安全培训视频",
-    "date": "2026-12-23T14:38:01Z",
-    "url": "https://github.com/xiaomi89757/-/commit/583acfff24e8357da61e721c129fb51d6b62aafc"
+    "sha": "254f2b3bb686ba7bd8fe568d4f1189d4f3bbce54",
+    "message": "",
+    "date": "2026-12-30T01:10:52.607Z",
+    "url": "https://github.com/xiaomi89757/-/commit/254f2b3bb686ba7bd8fe568d4f1189d4f3bbce54"
   },
   "latestPost": {
     "slug": "safety-duty-automation-07-week4-19-fixes",
@@ -48,11 +48,11 @@
     {
       "idx": "03",
       "label": "最近改动",
-      "title": "移除旧视频，只保留自制电动叉车安全培训视频",
-      "meta": "2026-12-23 · GitHub",
+      "title": "更新站点内容",
+      "meta": "2026-12-30 · GitHub",
       "status": "已提交",
       "done": true,
-      "href": "https://github.com/xiaomi89757/-/commit/583acfff24e8357da61e721c129fb51d6b62aafc"
+      "href": "https://github.com/xiaomi89757/-/commit/254f2b3bb686ba7bd8fe568d4f1189d4f3bbce54"
     }
   ],
   "site": {
