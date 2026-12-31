@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-31T10:08:31.032Z",
+  "updatedAt": "2026-12-31T18:00:05.129Z",
   "commit": {
-    "sha": "d0d6f2679d294846c5e38d94ccf16e5f43f6f2f8",
+    "sha": "c415bd698e5ddf910f1e431042530472d5bf79d1",
     "message": "",
-    "date": "2026-12-31T10:08:31.031Z",
-    "url": "https://github.com/xiaomi89757/-/commit/d0d6f2679d294846c5e38d94ccf16e5f43f6f2f8"
+    "date": "2026-12-31T18:00:05.129Z",
+    "url": "https://github.com/xiaomi89757/-/commit/c415bd698e5ddf910f1e431042530472d5bf79d1"
   },
   "latestPost": {
-    "slug": "safety-duty-automation-08-review",
-    "title": "安全履职自动化（八）：复盘，自动化能替你算账，替不了你定规矩",
-    "date": "2026-12-31",
-    "summary": "三条经验——口径只有一份、处处留痕、敢说不知道；三个还没解决的坑——数据缺失、语音不认、语义模糊。工具只做证据，不做处分。"
+    "slug": "safety-duty-automation-09-checklist",
+    "title": "安全履职自动化（九）：想照抄这套，先备齐六样东西",
+    "date": "2027-01-01",
+    "summary": "别先写代码。口径、渠道、人员台账、只读数据源、留痕机制、愿意改口径的人——六样缺一样，后面都要返工。"
   },
   "latestVideo": {
     "bvid": "BV1giUXzuEKu",
@@ -22,7 +22,7 @@
     "url": "https://www.bilibili.com/video/BV1giUXzuEKu"
   },
   "counts": {
-    "posts": 13,
+    "posts": 14,
     "projects": 5,
     "videos": 1
   },
@@ -30,11 +30,11 @@
     {
       "idx": "01",
       "label": "刚写完",
-      "title": "安全履职自动化（八）：复盘，自动化能替你算账，替不了你定规矩",
-      "meta": "2026-12-31 · 笔记",
+      "title": "安全履职自动化（九）：想照抄这套，先备齐六样东西",
+      "meta": "2027-01-01 · 笔记",
       "status": "已发布",
       "done": true,
-      "href": "/notes/safety-duty-automation-08-review"
+      "href": "/notes/safety-duty-automation-09-checklist"
     },
     {
       "idx": "02",
@@ -49,10 +49,10 @@
       "idx": "03",
       "label": "最近改动",
       "title": "更新站点内容",
-      "meta": "2026-12-31 · GitHub",
+      "meta": "2027-01-01 · GitHub",
       "status": "已提交",
       "done": true,
-      "href": "https://github.com/xiaomi89757/-/commit/d0d6f2679d294846c5e38d94ccf16e5f43f6f2f8"
+      "href": "https://github.com/xiaomi89757/-/commit/c415bd698e5ddf910f1e431042530472d5bf79d1"
     }
   ],
   "site": {
