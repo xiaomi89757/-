@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2027-01-01T12:08:10.936Z",
+  "updatedAt": "2027-01-01T20:14:52.584Z",
   "commit": {
-    "sha": "dbf4151836fa177fe3702c2f572d0e9eee3ba092",
+    "sha": "6b6bfa6a696ba29e9cc123ababcaba424be06f0f",
     "message": "",
-    "date": "2027-01-01T12:08:10.936Z",
-    "url": "https://github.com/xiaomi89757/-/commit/dbf4151836fa177fe3702c2f572d0e9eee3ba092"
+    "date": "2027-01-01T20:14:52.583Z",
+    "url": "https://github.com/xiaomi89757/-/commit/6b6bfa6a696ba29e9cc123ababcaba424be06f0f"
   },
   "latestPost": {
-    "slug": "safety-duty-automation-09-checklist",
-    "title": "安全履职自动化（九）：想照抄这套，先备齐六样东西",
-    "date": "2027-01-01",
-    "summary": "别先写代码。口径、渠道、人员台账、只读数据源、留痕机制、愿意改口径的人——六样缺一样，后面都要返工。"
+    "slug": "safety-duty-automation-10-next",
+    "title": "安全履职自动化（十）：下一步，把周末算总账变成每天看得见",
+    "date": "2027-01-02",
+    "summary": "从周结到日清、从人工判定到规则沉淀、从表格到卡片；不自动扣分、不上云、不公开姓名明细。工具最好的状态，是大家把时间用在现场。"
   },
   "latestVideo": {
     "bvid": "BV1giUXzuEKu",
@@ -22,7 +22,7 @@
     "url": "https://www.bilibili.com/video/BV1giUXzuEKu"
   },
   "counts": {
-    "posts": 14,
+    "posts": 15,
     "projects": 5,
     "videos": 1
   },
@@ -30,11 +30,11 @@
     {
       "idx": "01",
       "label": "刚写完",
-      "title": "安全履职自动化（九）：想照抄这套，先备齐六样东西",
-      "meta": "2027-01-01 · 笔记",
+      "title": "安全履职自动化（十）：下一步，把周末算总账变成每天看得见",
+      "meta": "2027-01-02 · 笔记",
       "status": "已发布",
       "done": true,
-      "href": "/notes/safety-duty-automation-09-checklist"
+      "href": "/notes/safety-duty-automation-10-next"
     },
     {
       "idx": "02",
@@ -49,10 +49,10 @@
       "idx": "03",
       "label": "最近改动",
       "title": "更新站点内容",
-      "meta": "2027-01-01 · GitHub",
+      "meta": "2027-01-02 · GitHub",
       "status": "已提交",
       "done": true,
-      "href": "https://github.com/xiaomi89757/-/commit/dbf4151836fa177fe3702c2f572d0e9eee3ba092"
+      "href": "https://github.com/xiaomi89757/-/commit/6b6bfa6a696ba29e9cc123ababcaba424be06f0f"
     }
   ],
   "site": {
